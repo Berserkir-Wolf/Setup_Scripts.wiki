@@ -1,9 +1,11 @@
+## Function
 This one is intended to take a specified user profile and copies it into the 'Default' profile folder, to get new user profiles to use it as a template.
 It's best run from the SysPrep environment, before running through the OOBE on Windows.
 
+## Status
 It is currently in a non/partially functional state, as getting all the relevant permissions etc figured out is a little painful.
 
-Functions needed:
+## Todo
 
 - [ ] Set Profile
   - [ ] Prompt
