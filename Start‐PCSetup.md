@@ -1,8 +1,12 @@
+## Function
 This one is mostly just because I'm lazy, and don't like going through all the manual steps to remove bloatware malarkey when setting up a new PC/workstation.
 
 It's also intended to do some of the default settings we use for work, but those are under development still.
 
-Functions needed:
+## Status
+This is currently in a non/partially functional state, as there is a little crossover with the Set-DefaultProfile script.
+
+## Todo
 
 - [ ] Uninstall applications
   - [ ] If HP
